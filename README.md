@@ -3,10 +3,7 @@
 More information about me, posts on tech and development stuff and a cool tech-related newsletter you can subscribe to, 
 is here [on my personal site](https://site.supertechman.com). If you need to contact me, do it over on X which is where I'm the most active.
 
-[<img src="https://ci-badges.supertechman.com//badges/user-1.svg" alt="CI User Badge">](https://ci-badges.supertechman.com)
 [![follow](https://img.shields.io/twitter/follow/ruialvel?style=social)](https://twitter.com/ruialvel)
-
-Proud father of the CodeIgniter Resources Network and CI user badges. Get yours here: [https://ci-badges.supertechman.com/](https://ci-badges.supertechman.com/)
 
 # Some of my public stuff
 
@@ -24,3 +21,7 @@ Proud father of the CodeIgniter Resources Network and CI user badges. Get yours 
 
 ## Linux
 [Hermes on Linux](https://github.com/0RuiAlvel0/surface-hermes-workstation) - Ubuntu on a 2015 Surface Book: linux-surface kernel, Wayland, keyboard-first desktop, a persistent agent in the machine, and the runbooks that rebuild it. Currently making this a general AI-agent-first guidebook for any PC. A work in progress.
+
+## CodeIgniter
+[<img src="https://ci-badges.supertechman.com//badges/user-1.svg" alt="CI User Badge">](https://ci-badges.supertechman.com)
+Proud father of the CodeIgniter Resources Network and CI user badges. Get yours here: [https://ci-badges.supertechman.com/](https://ci-badges.supertechman.com/)
