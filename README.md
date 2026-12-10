@@ -24,4 +24,6 @@ is here [on my personal site](https://site.supertechman.com). If you need to con
 
 ## CodeIgniter
 [<img src="https://ci-badges.supertechman.com//badges/user-1.svg" alt="CI User Badge">](https://ci-badges.supertechman.com)
-Proud father of the CodeIgniter Resources Network and CI user badges. Get yours here: [https://ci-badges.supertechman.com/](https://ci-badges.supertechman.com/)
+Proud father of the CodeIgniter Resources Network and CI user badges. 
+
+Get yours here: [https://ci-badges.supertechman.com/](https://ci-badges.supertechman.com/)
