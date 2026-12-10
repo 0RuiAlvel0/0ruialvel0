@@ -19,11 +19,11 @@ is here [on my personal site](https://site.supertechman.com). If you need to con
 
 [<img src="https://img.shields.io/badge/verified_installs-205-blue">](https://github.com/0RuiAlvel0/copilot-credit-tracker) Track GitHub Copilot AI credit usage against the current month. A VS Code extension.
 
-## Linux
+## Linux stuff
 [Hermes on Linux](https://github.com/0RuiAlvel0/surface-hermes-workstation) - Ubuntu on a 2015 Surface Book: linux-surface kernel, Wayland, keyboard-first desktop, a persistent agent in the machine, and the runbooks that rebuild it. Currently making this a general AI-agent-first guidebook for any PC. A work in progress.
 
 ## CodeIgniter
 [<img src="https://ci-badges.supertechman.com//badges/user-1.svg" alt="CI User Badge">](https://ci-badges.supertechman.com)
-Proud father of the CodeIgniter Resources Network and CI user badges. 
+Proud father of the CodeIgniter Resources Network and CI user badges.
 
 Get yours here: [https://ci-badges.supertechman.com/](https://ci-badges.supertechman.com/)
