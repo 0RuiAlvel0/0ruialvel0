@@ -19,8 +19,8 @@ is here [on my personal site](https://site.supertechman.com). If you need to con
 
 [<img src="https://img.shields.io/badge/verified_installs-210-blue">](https://github.com/0RuiAlvel0/copilot-credit-tracker) Track GitHub Copilot AI credit usage against the current month. A VS Code extension.
 
-## Linux stuff
-[Hermes on Linux](https://github.com/0RuiAlvel0/surface-hermes-workstation) - Ubuntu on a 2015 Surface Book: linux-surface kernel, Wayland, keyboard-first desktop, a persistent agent in the machine, and the runbooks that rebuild it. Currently making this a general AI-agent-first guidebook for any PC. A work in progress.
+## Linux + AI stuff
+[Your local intelligent sysadmin](https://github.com/0RuiAlvel0/surface-hermes-workstation) - Your own personal, ultra-knowledgeable and always ready local sysadmin that will setup your PC automatically, create any application you need and fix any issue you encounter. It also knows a thing or two about life! Make your computer truly and completely yours and reproduce the setup every time you need. A work in progress that is already alive on my own laptop. Great new world indeed!! 
 
 ## CodeIgniter
 [<img src="https://ci-badges.supertechman.com//badges/user-1.svg" alt="CI User Badge">](https://ci-badges.supertechman.com)
