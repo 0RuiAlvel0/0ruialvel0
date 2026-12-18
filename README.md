@@ -20,7 +20,7 @@ is here [on my personal site](https://site.supertechman.com). If you need to con
 
 ## VS code extension
 
-[<img src="https://img.shields.io/badge/verified_installs-210-blue">](https://github.com/0RuiAlvel0/copilot-credit-tracker) Track GitHub Copilot AI credit usage against the current month. A VS Code extension.
+[<img src="https://img.shields.io/badge/verified_installs-213-blue">](https://github.com/0RuiAlvel0/copilot-credit-tracker) Track GitHub Copilot AI credit usage against the current month. A VS Code extension.
 
 ## CodeIgniter
 [<img src="https://ci-badges.supertechman.com//badges/user-1.svg" alt="CI User Badge">](https://ci-badges.supertechman.com)
